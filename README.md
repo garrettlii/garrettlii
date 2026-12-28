@@ -1,4 +1,8 @@
-## Hi there 👋
+## Hi!
+
+I'm Garrett, an undergraduate at Stanford studying EE/CS, currently interested in AI alignment research and robotics.
+Currently working in the CHARM Lab on soft-growing robotics and conducting personal research on preference transmission through weight-space programming.
+Don't hesitate to reach out!
 
 <!--
 **garrettlii/garrettlii** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
